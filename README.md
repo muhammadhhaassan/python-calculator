@@ -1,11 +1,13 @@
 # Python Calculator
 
-A small beginner Python project that takes two numbers from the user and calculates:
+A small beginner Python project that takes two whole numbers from the user and calculates:
 
 - Addition
 - Multiplication
 - Subtraction
 - Division
+
+The results are printed in that order.
 
 ## How to run
 
@@ -16,20 +18,20 @@ python3 calculator.py
 ## Example
 
 ```text
-Enter the first number: 10
-Enter the second number: 2
-Addition: 12.0
-Multiplication: 20.0
-Subtraction: 8.0
-Division: 5.0
+enter the first number:10
+enter the second number:10
+20
+100
+0
+1.0
 ```
 
 ## What I learned
 
 - Taking input from the user with `input()`
-- Converting text to numbers with `float()`
-- Storing values in variables
-- Using arithmetic operators
-- Handling division by zero with an `if` statement
+- Converting the input to whole numbers with `int()`
+- Storing values and results in variables
+- Using arithmetic operators for addition, multiplication, subtraction, and division
+- Printing results with `print()`
 
 Built by Muhammad Hassan while learning Python.
